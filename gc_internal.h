@@ -38,4 +38,8 @@ struct heap {
     float gc_threshold;
 };
 
+bool is_allocated_bit(heap_t *h, void *ptr);
+void clear_alloc_bit(heap_t *h, void *ptr);
+void set_alloc_bit(heap_t *h, void *ptr);
+
 #endif
